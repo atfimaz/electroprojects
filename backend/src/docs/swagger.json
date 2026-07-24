@@ -1,0 +1,50 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "MakerHub API",
+    "version": "1.0.0",
+    "description": "Enterprise-grade API for the MakerHub engineering marketplace"
+  },
+  "paths": {
+    "/api/health": {
+      "get": {
+        "summary": "Health check"
+      }
+    },
+    "/api/auth/register": {
+      "post": {
+        "summary": "Register a user"
+      }
+    },
+    "/api/products": {
+      "get": {
+        "summary": "List products"
+      }
+    },
+    "/api/learning": {
+      "get": {
+        "summary": "List published courses"
+      }
+    },
+    "/api/blog": {
+      "get": {
+        "summary": "List published posts"
+      }
+    },
+    "/api/projects": {
+      "get": {
+        "summary": "List published projects"
+      }
+    },
+    "/api/community/questions": {
+      "get": {
+        "summary": "List community questions"
+      }
+    },
+    "/api/site/contact": {
+      "post": {
+        "summary": "Submit contact form"
+      }
+    }
+  }
+}
