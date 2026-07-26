@@ -1,41 +1,44 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 :root {
-  color-scheme: dark;
-  font-family: 'Inter', system-ui, sans-serif;
+  color-scheme: dark light;
+  font-family: "Inter", system-ui, sans-serif;
   line-height: 1.5;
   font-weight: 400;
-  color: #f8fafc;
-  background: #020617;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Light mode */
 body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 50%, #f0fdfa 100%);
+  color: #1e293b;
+}
+
+/* Dark mode */
+.dark body {
   background:
-    radial-gradient(circle at top left, rgba(45, 212, 191, 0.16), transparent 28%),
-    radial-gradient(circle at top right, rgba(99, 102, 241, 0.24), transparent 30%),
-    linear-gradient(135deg, #020617 0%, #0f172a 45%, #111827 100%);
+    radial-gradient(
+      circle at top left,
+      rgba(45, 212, 191, 0.12),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(99, 102, 241, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #0a0e27 0%, #0f172a 50%, #111827 100%);
   color: #e2e8f0;
 }
-
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(120deg, rgba(34, 211, 238, 0.08), transparent 40%, rgba(129, 140, 248, 0.08));
-  mix-blend-mode: screen;
-}
-
 
 .dark {
   color-scheme: dark;
@@ -48,4 +51,32 @@ body::before {
 ::selection {
   background: #2563eb;
   color: white;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.dark body::before {
+  background: linear-gradient(
+    120deg,
+    rgba(34, 211, 238, 0.06),
+    transparent 40%,
+    rgba(129, 140, 248, 0.06)
+  );
+  mix-blend-mode: screen;
+}
+
+/* Animated running border for ProductCard */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }

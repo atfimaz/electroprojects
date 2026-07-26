@@ -1,47 +1,179 @@
-import { Link } from 'react-router-dom';
-import { ArrowRight, Github, Instagram, Linkedin } from 'lucide-react';
+import { Link } from "react-router-dom";
+import { ArrowRight, Github, Instagram, Linkedin, Mail } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className='border-t border-slate-200 bg-white/80 dark:border-slate-800 dark:bg-slate-950/70'>
-      <div className='mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-4 lg:px-8'>
-        <div>
-          <h3 className='text-lg font-semibold text-slate-900 dark:text-white'>ElectroProject</h3>
-          <p className='mt-3 text-sm text-slate-600 dark:text-slate-400'>A modern engineering marketplace for components, kits, learning, 3D printing, and custom services.</p>
-        </div>
-        <div>
-          <h4 className='text-sm font-semibold uppercase tracking-[0.2em] text-slate-700 dark:text-slate-300'>Explore</h4>
-          <ul className='mt-4 space-y-2 text-sm text-slate-600 dark:text-slate-400'>
-            <li><Link to='/shop' className='hover:text-blue-600'>Shop</Link></li>
-            <li><Link to='/learning' className='hover:text-blue-600'>Learning</Link></li>
-            <li><Link to='/services' className='hover:text-blue-600'>Services</Link></li>
-            <li><Link to='/projects' className='hover:text-blue-600'>Projects</Link></li>
-            <li><Link to='/blog' className='hover:text-blue-600'>Blog</Link></li>
-            <li><Link to='/community' className='hover:text-blue-600'>Community</Link></li>
-            <li><Link to='/3d-printing' className='hover:text-blue-600'>3D Printing</Link></li>
-          </ul>
-        </div>
-        <div>
-          <h4 className='text-sm font-semibold uppercase tracking-[0.2em] text-slate-700 dark:text-slate-300'>Support</h4>
-          <ul className='mt-4 space-y-2 text-sm text-slate-600 dark:text-slate-400'>
-            <li><Link to='/about' className='hover:text-blue-600'>About</Link></li>
-            <li><Link to='/contact' className='hover:text-blue-600'>Contact</Link></li>
-            <li><Link to='/policies/shipping' className='hover:text-blue-600'>Shipping</Link></li>
-            <li><Link to='/policies/returns' className='hover:text-blue-600'>Returns</Link></li>
-            <li><Link to='/policies/privacy' className='hover:text-blue-600'>Privacy</Link></li>
-            <li><Link to='/policies/terms' className='hover:text-blue-600'>Terms</Link></li>
-          </ul>
-        </div>
-        <div>
-          <h4 className='text-sm font-semibold uppercase tracking-[0.2em] text-slate-700 dark:text-slate-300'>Stay Connected</h4>
-          <div className='mt-4 flex gap-3'>
-            <a className='rounded-full border border-slate-300 p-2 text-slate-600 dark:border-slate-700 dark:text-slate-300' href='https://github.com' target='_blank' rel='noreferrer'><Github className='h-4 w-4' /></a>
-            <a className='rounded-full border border-slate-300 p-2 text-slate-600 dark:border-slate-700 dark:text-slate-300' href='https://instagram.com' target='_blank' rel='noreferrer'><Instagram className='h-4 w-4' /></a>
-            <a className='rounded-full border border-slate-300 p-2 text-slate-600 dark:border-slate-700 dark:text-slate-300' href='https://linkedin.com' target='_blank' rel='noreferrer'><Linkedin className='h-4 w-4' /></a>
+    <footer className="border-t border-slate-200/50 bg-white/50 backdrop-blur dark:border-slate-800/50 dark:bg-slate-950/50">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <div className="grid gap-8 md:grid-cols-4 lg:gap-12">
+          <div className="md:col-span-2">
+            <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+              ElectroProject
+            </h3>
+            <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">
+              A modern engineering marketplace for components, kits, learning,
+              3D printing, and custom services. Built for makers, engineers, and
+              innovators.
+            </p>
+            <div className="mt-6 flex gap-3">
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-lg border border-slate-300 p-2 text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 dark:border-slate-700 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
+              >
+                <Github className="h-5 w-5" />
+              </a>
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-lg border border-slate-300 p-2 text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 dark:border-slate-700 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
+              >
+                <Instagram className="h-5 w-5" />
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-lg border border-slate-300 p-2 text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 dark:border-slate-700 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
+              >
+                <Linkedin className="h-5 w-5" />
+              </a>
+              <a
+                href="mailto:support@electroproject.com"
+                className="rounded-lg border border-slate-300 p-2 text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 dark:border-slate-700 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
+              >
+                <Mail className="h-5 w-5" />
+              </a>
+            </div>
           </div>
-          <Link to='/register' className='mt-6 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600 px-4 py-2 text-sm font-medium text-white shadow-lg shadow-cyan-500/20'>
-            Join ElectroProject <ArrowRight className='h-4 w-4' />
-          </Link>
+
+          <div>
+            <h4 className="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white">
+              Explore
+            </h4>
+            <ul className="mt-4 space-y-2 text-sm text-slate-600 dark:text-slate-400">
+              <li>
+                <Link
+                  to="/shop"
+                  className="transition hover:text-blue-600 dark:hover:text-cyan-400"
+                >
+                  Shop
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/learning"
+                  className="transition hover:text-blue-600 dark:hover:text-cyan-400"
+                >
+                  Learning
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/services"
+                  className="transition hover:text-blue-600 dark:hover:text-cyan-400"
+                >
+                  Services
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/projects"
+                  className="transition hover:text-blue-600 dark:hover:text-cyan-400"
+                >
+                  Projects
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/blog"
+                  className="transition hover:text-blue-600 dark:hover:text-cyan-400"
+                >
+                  Blog
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/community"
+                  className="transition hover:text-blue-600 dark:hover:text-cyan-400"
+                >
+                  Community
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white">
+              Support
+            </h4>
+            <ul className="mt-4 space-y-2 text-sm text-slate-600 dark:text-slate-400">
+              <li>
+                <Link
+                  to="/about"
+                  className="transition hover:text-blue-600 dark:hover:text-cyan-400"
+                >
+                  About
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/contact"
+                  className="transition hover:text-blue-600 dark:hover:text-cyan-400"
+                >
+                  Contact
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/policies/shipping"
+                  className="transition hover:text-blue-600 dark:hover:text-cyan-400"
+                >
+                  Shipping
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/policies/returns"
+                  className="transition hover:text-blue-600 dark:hover:text-cyan-400"
+                >
+                  Returns
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/policies/privacy"
+                  className="transition hover:text-blue-600 dark:hover:text-cyan-400"
+                >
+                  Privacy
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/policies/terms"
+                  className="transition hover:text-blue-600 dark:hover:text-cyan-400"
+                >
+                  Terms
+                </Link>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-8 border-t border-slate-200/50 pt-8 dark:border-slate-800/50">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-sm text-slate-600 dark:text-slate-400">
+              © {new Date().getFullYear()} ElectroProject. All rights reserved.
+            </p>
+            <Link
+              to="/register"
+              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-blue-600 to-cyan-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:from-blue-700 hover:to-cyan-700 dark:from-cyan-600 dark:to-blue-600 dark:hover:from-cyan-700 dark:hover:to-blue-700"
+            >
+              Join Now <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

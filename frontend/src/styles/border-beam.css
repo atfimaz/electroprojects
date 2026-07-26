@@ -1,0 +1,38 @@
+.border-beam {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* Mask so only the border is visible */
+.border-beam::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: inherit;
+  background: inherit;
+
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+
+  padding: 2px;
+}
+
+/* Nice glow on hover */
+.group:hover .border-beam {
+  filter: drop-shadow(0 0 6px rgba(6, 182, 212, 0.8))
+    drop-shadow(0 0 12px rgba(37, 99, 235, 0.5));
+}
+
+/* Optional smoother rendering */
+.border-beam,
+.border-beam * {
+  will-change: transform;
+  backface-visibility: hidden;
+}
