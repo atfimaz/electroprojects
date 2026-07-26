@@ -12,6 +12,13 @@ export default function ProductCard({ product, showBorder = false }) {
 
   const { addToCart } = useCart();
 
+  const cover = (() => {
+    if (!product) return undefined;
+    const first = product.images && product.images[0];
+    if (!first) return undefined;
+    return typeof first === "string" ? first : first?.url || undefined;
+  })();
+
   const getStockBadge = () => {
     if (stock === 0) {
       return {
@@ -72,31 +79,18 @@ export default function ProductCard({ product, showBorder = false }) {
         "
       >
         {/* Product Preview */}
-        <div
-          className="
-          relative aspect-video
-          overflow-hidden
-          rounded-t-2xl
-          bg-gradient-to-br
-          from-slate-900
-          via-slate-800
-          to-slate-950
-          "
-        >
-          <div
-            className="
-            absolute inset-0
-            bg-gradient-to-t
-            from-black/60
-            via-transparent
-            opacity-0
-            transition
-            duration-300
-            group-hover:opacity-100
-            "
-          />
+        <div className="relative overflow-hidden  aspect-video rounded-t-2xl bg-gradient-to-br from-slate-900 via-slate-800 to-slate-950">
+          {cover ? (
+            <img
+              src={cover}
+              alt={product.name || product.title}
+              loading="lazy"
+              className="absolute inset-0 object-cover w-full h-full"
+            />
+          ) : null}
+          <div className="absolute inset-0 transition duration-300 opacity-0  bg-gradient-to-t from-black/60 via-transparent group-hover:opacity-100" />
 
-          <div className="flex h-full flex-col justify-between p-4">
+          <div className="flex flex-col justify-between h-full p-4">
             <div className="flex gap-2">
               <span
                 className={`
@@ -114,19 +108,8 @@ export default function ProductCard({ product, showBorder = false }) {
               </span>
 
               {rating > 0 && (
-                <span
-                  className="
-                  flex items-center gap-1
-                  rounded-lg
-                  bg-yellow-500/20
-                  px-2
-                  py-1
-                  text-xs
-                  font-semibold
-                  text-yellow-400
-                  "
-                >
-                  <Star className="h-3 w-3 fill-yellow-400" />
+                <span className="flex items-center gap-1 px-2 py-1 text-xs font-semibold text-yellow-400 rounded-lg  bg-yellow-500/20">
+                  <Star className="w-3 h-3 fill-yellow-400" />
                   {rating.toFixed(1)}
                 </span>
               )}
@@ -146,68 +129,26 @@ export default function ProductCard({ product, showBorder = false }) {
         </div>
 
         {/* Product Details */}
-        <div className="space-y-4 p-5">
+        <div className="p-5 space-y-4">
           <div>
-            <p
-              className="
-              text-xs
-              font-semibold
-              uppercase
-              tracking-wider
-              text-slate-500
-              dark:text-slate-400
-              "
-            >
+            <p className="text-xs font-semibold tracking-wider uppercase  text-slate-500 dark:text-slate-400">
               {category}
             </p>
 
-            <h3
-              className="
-              mt-2
-              line-clamp-2
-              text-lg
-              font-bold
-              text-slate-900
-              dark:text-white
-              "
-            >
+            <h3 className="mt-2 text-lg font-bold  line-clamp-2 text-slate-900 dark:text-white">
               {product.name || product.title}
             </h3>
           </div>
 
-          <p
-            className="
-            line-clamp-2
-            text-sm
-            text-slate-600
-            dark:text-slate-400
-            "
-          >
+          <p className="text-sm  line-clamp-2 text-slate-600 dark:text-slate-400">
             {product.description || product.shortDescription}
           </p>
 
-          <div
-            className="
-            flex
-            items-end
-            justify-between
-            border-t
-            border-slate-200
-            pt-4
-            dark:border-slate-800
-            "
-          >
+          <div className="flex items-end justify-between pt-4 border-t  border-slate-200 dark:border-slate-800">
             <div>
               <p className="text-xs text-slate-500">Price</p>
 
-              <p
-                className="
-                text-2xl
-                font-extrabold
-                text-slate-900
-                dark:text-white
-                "
-              >
+              <p className="text-2xl font-extrabold  text-slate-900 dark:text-white">
                 ₹{product.price}
               </p>
             </div>
@@ -231,32 +172,15 @@ export default function ProductCard({ product, showBorder = false }) {
                 dark:hover:bg-cyan-700
                 "
               >
-                <ShoppingCart className="h-5 w-5" />
+                <ShoppingCart className="w-5 h-5" />
               </button>
 
               <Link
                 to={`/product/${slug}`}
-                className="
-                inline-flex
-                items-center
-                gap-2
-                rounded-xl
-                bg-slate-100
-                px-4
-                py-2
-                text-sm
-                font-semibold
-                text-slate-900
-                transition-all
-                hover:scale-105
-                hover:bg-slate-200
-                dark:bg-slate-800
-                dark:text-white
-                dark:hover:bg-slate-700
-                "
+                className="inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold transition-all  rounded-xl bg-slate-100 text-slate-900 hover:scale-105 hover:bg-slate-200 dark:bg-slate-800 dark:text-white dark:hover:bg-slate-700"
               >
                 View
-                <ArrowRight className="h-4 w-4" />
+                <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
           </div>
