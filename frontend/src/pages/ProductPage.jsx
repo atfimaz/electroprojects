@@ -119,7 +119,7 @@ export default function ProductPage() {
           <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-6">
             <div>
               <p className="text-sm text-slate-400">Starting at</p>
-              <p className="text-3xl font-semibold text-white">${product.price}</p>
+              <p className="text-3xl font-semibold text-white">₹{product.price}</p>
             </div>
             <div className="flex items-center gap-3">
               <input

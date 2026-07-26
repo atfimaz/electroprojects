@@ -14,7 +14,7 @@ export default function ProductCard({ product }) {
             <p className='text-sm font-medium uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400'>{category}</p>
             <p className='mt-2 text-xl font-semibold text-slate-900 dark:text-white'>{product.name || product.title}</p>
           </div>
-          <span className='rounded-full bg-blue-600 px-3 py-1 text-sm font-medium text-white'>${product.price}</span>
+          <span className='rounded-full bg-blue-600 px-3 py-1 text-sm font-medium text-white'>₹{product.price}</span>
         </div>
       </div>
       <div className='p-6'>
@@ -30,7 +30,7 @@ export default function ProductCard({ product }) {
         <p className='mt-2 text-sm text-slate-600 dark:text-slate-400'>{product.description || product.shortDescription}</p>
         <div className='mt-5 flex items-center justify-between'>
           <div>
-            <p className='text-lg font-semibold text-slate-900 dark:text-white'>${product.price}</p>
+            <p className='text-lg font-semibold text-slate-900 dark:text-white'>₹{product.price}</p>
             <p className='text-sm text-emerald-500'>In stock</p>
           </div>
           <Link to={`/product/${slug}`} className='inline-flex items-center gap-2 rounded-full bg-blue-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-blue-700'>

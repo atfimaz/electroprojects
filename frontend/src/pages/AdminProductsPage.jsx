@@ -148,7 +148,7 @@ export default function AdminProductsPage() {
                 </div>
               </div>
               <div className='flex items-center gap-3'>
-                <span className='font-semibold text-slate-900 dark:text-white'>${product.price}</span>
+                <span className='font-semibold text-slate-900 dark:text-white'>₹{product.price}</span>
                 <Link to={`/product/${product.slug}`} className='rounded-full border border-slate-300 px-4 py-2 text-sm dark:border-slate-700'>View</Link>
                 <button type='button' onClick={() => openEdit(product)} className='rounded-full bg-slate-100 px-4 py-2 text-sm dark:bg-slate-800'>Edit</button>
                 <button type='button' onClick={() => handleDelete(product._id)} className='rounded-full bg-rose-100 px-4 py-2 text-sm text-rose-600'>Delete</button>
@@ -174,7 +174,7 @@ export default function AdminProductsPage() {
           </div>
           <div className='grid gap-4 sm:grid-cols-2'>
             <div>
-              <label className='mb-1.5 block text-sm font-medium text-slate-700 dark:text-slate-200'>Price ($)</label>
+              <label className='mb-1.5 block text-sm font-medium text-slate-700 dark:text-slate-200'>Price (₹)</label>
               <input type='number' min='0' step='0.01' className={inputClass} value={form.price} onChange={(e) => setForm({ ...form, price: Number(e.target.value) })} />
             </div>
             <div>

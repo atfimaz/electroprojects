@@ -21,7 +21,7 @@ export default function CourseCard({ course }) {
         <span>{lessonCount} lessons</span>
       </div>
       <div className='mt-6 flex items-center justify-between'>
-        <span className='text-sm font-semibold text-slate-700 dark:text-slate-200'>${course.price}</span>
+        <span className='text-sm font-semibold text-slate-700 dark:text-slate-200'>₹{course.price}</span>
         <Link to={`/learning/${slug}`} className='inline-flex items-center gap-2 text-sm font-semibold text-cyan-600'>Watch <PlayCircle size={16} /></Link>
       </div>
     </div>

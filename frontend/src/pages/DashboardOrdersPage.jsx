@@ -50,7 +50,7 @@ export default function DashboardOrdersPage() {
               <div className="flex flex-wrap items-center justify-between gap-4">
                 <div>
                   <p className="text-sm text-slate-500">Order #{order._id.slice(-8).toUpperCase()}</p>
-                  <p className="mt-1 font-semibold text-slate-900 dark:text-white">${order.total?.toFixed(2)}</p>
+                  <p className="mt-1 font-semibold text-slate-900 dark:text-white">₹{order.total?.toFixed(2)}</p>
                   {isAdmin && order.user ? <p className="mt-1 text-xs text-slate-500">{order.user.name} ({order.user.email})</p> : null}
                 </div>
                 <div className="text-right text-sm">
@@ -72,7 +72,7 @@ export default function DashboardOrdersPage() {
                 {order.items?.map((item, index) => (
                   <div key={item._id || index} className="flex justify-between">
                     <span>{item.product?.name || 'Product'} × {item.quantity}</span>
-                    <span>${(item.price * item.quantity).toFixed(2)}</span>
+                    <span>₹{(item.price * item.quantity).toFixed(2)}</span>
                   </div>
                 ))}
               </div>

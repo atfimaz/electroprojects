@@ -105,7 +105,7 @@ export default function DashboardPage() {
                     <p className='mt-1 capitalize text-slate-500'>{order.status}</p>
                   </div>
                   <p className='font-semibold text-slate-900 dark:text-white'>
-                    ${Number(order.total || 0).toFixed(2)}
+                    ₹{Number(order.total || 0).toFixed(2)}
                   </p>
                 </div>
               ))}

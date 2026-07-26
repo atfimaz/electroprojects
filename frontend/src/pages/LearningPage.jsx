@@ -67,7 +67,7 @@ export default function LearningPage() {
                 <p className='mt-2 text-sm text-slate-500 dark:text-slate-400'>Duration: {course.durationHours}h</p>
                 <p className='mt-2 text-sm text-slate-500 dark:text-slate-400'>Lessons: {lessonCount}</p>
                 <div className='mt-6 flex items-center justify-between'>
-                  <span className='text-lg font-semibold text-slate-900 dark:text-white'>${course.price}</span>
+                  <span className='text-lg font-semibold text-slate-900 dark:text-white'>₹{course.price}</span>
                   <Link to={`/learning/${course.slug}`} className='inline-flex items-center gap-2 rounded-full border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 dark:border-slate-700 dark:text-slate-200'>
                     <BookOpen className='h-4 w-4' /> Start Learning
                   </Link>

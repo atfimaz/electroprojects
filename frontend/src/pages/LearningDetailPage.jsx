@@ -71,7 +71,7 @@ export default function LearningDetailPage() {
           ) : null}
         </div>
         <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-          <p className="text-3xl font-semibold text-slate-900 dark:text-white">${course.price}</p>
+          <p className="text-3xl font-semibold text-slate-900 dark:text-white">₹{course.price}</p>
           <button type="button" className="mt-6 w-full rounded-full bg-blue-600 px-5 py-3 font-semibold text-white">
             Enroll now
           </button>

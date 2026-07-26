@@ -10,7 +10,7 @@ export default function KitCard({ kit }) {
       <h3 className='mt-5 text-xl font-semibold text-slate-900 dark:text-white'>{kit.name}</h3>
       <p className='mt-3 text-sm text-slate-600 dark:text-slate-400'>{kit.description}</p>
       <div className='mt-6 flex items-center justify-between'>
-        <span className='text-sm font-semibold text-blue-600'>${kit.price}</span>
+        <span className='text-sm font-semibold text-blue-600'>₹{kit.price}</span>
         <Link to='/shop' className='inline-flex items-center gap-2 text-sm font-semibold text-slate-700 dark:text-slate-200'>Explore <ArrowRight size={16} /></Link>
       </div>
     </div>

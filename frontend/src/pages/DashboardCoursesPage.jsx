@@ -157,7 +157,7 @@ export default function DashboardCoursesPage() {
                 <p className='mt-1 text-sm text-slate-600 dark:text-slate-400'>{course.description}</p>
               </div>
               <div className='flex items-center gap-3'>
-                <span className='font-semibold text-slate-900 dark:text-white'>${course.price}</span>
+                <span className='font-semibold text-slate-900 dark:text-white'>₹{course.price}</span>
                 <Link to={`/learning/${course.slug}`} className='rounded-full border border-slate-300 px-4 py-2 text-sm dark:border-slate-700'>View</Link>
                 {isAdmin ? (
                   <>

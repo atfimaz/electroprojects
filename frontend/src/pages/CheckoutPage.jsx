@@ -211,22 +211,22 @@ export default function CheckoutPage() {
                 <span>
                   {item.product?.name} × {item.quantity}
                 </span>
-                <span>${(item.price * item.quantity).toFixed(2)}</span>
+                <span>₹{(item.price * item.quantity).toFixed(2)}</span>
               </div>
             ))}
             {cart.discount > 0 ? (
               <div className="flex justify-between text-emerald-600">
                 <span>Discount</span>
-                <span>-${cart.discount.toFixed(2)}</span>
+                <span>-₹{cart.discount.toFixed(2)}</span>
               </div>
             ) : null}
             <div className="flex items-center justify-between">
               <span>Shipping</span>
-              <span>${shipping.toFixed(2)}</span>
+              <span>₹{shipping.toFixed(2)}</span>
             </div>
             <div className="flex items-center justify-between border-t border-slate-200 pt-3 text-base font-semibold text-slate-900 dark:border-slate-800 dark:text-white">
               <span>Total</span>
-              <span>${total.toFixed(2)}</span>
+              <span>₹{total.toFixed(2)}</span>
             </div>
           </div>
         </div>

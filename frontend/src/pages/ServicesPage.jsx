@@ -10,10 +10,10 @@ import api from '../services/api';
 import { useAuthContext } from '../contexts/AuthContext';
 
 const services = [
-  { title: 'Embedded Development', description: 'Firmware, device logic, and low-level engineering support.', icon: Cpu, price: '$199' },
-  { title: 'CAD & Design', description: 'Mechanical and product design for custom hardware concepts.', icon: DraftingCompass, price: '$149' },
-  { title: '3D Printing', description: 'Fast prototyping and small-batch production with quality control.', icon: Package2, price: '$89' },
-  { title: 'Prototype Support', description: 'End-to-end engineering consulting from concept to launch.', icon: Wrench, price: '$249' },
+  { title: 'Embedded Development', description: 'Firmware, device logic, and low-level engineering support.', icon: Cpu, price: '₹199' },
+  { title: 'CAD & Design', description: 'Mechanical and product design for custom hardware concepts.', icon: DraftingCompass, price: '₹149' },
+  { title: '3D Printing', description: 'Fast prototyping and small-batch production with quality control.', icon: Package2, price: '₹89' },
+  { title: 'Prototype Support', description: 'End-to-end engineering consulting from concept to launch.', icon: Wrench, price: '₹249' },
 ];
 
 const faqs = [

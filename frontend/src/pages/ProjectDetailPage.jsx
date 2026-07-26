@@ -41,7 +41,7 @@ export default function ProjectDetailPage() {
         <p className="mt-4 text-slate-600 dark:text-slate-400">{project.description}</p>
         <div className="mt-6 flex flex-wrap gap-4 text-sm text-slate-500">
           <span>Difficulty: {project.difficulty}</span>
-          {project.estimatedCost ? <span>Est. cost: ${project.estimatedCost}</span> : null}
+          {project.estimatedCost ? <span>Est. cost: ₹{project.estimatedCost}</span> : null}
           {project.author?.name ? <span>By {project.author.name}</span> : null}
         </div>
         {project.componentsUsed?.length > 0 ? (

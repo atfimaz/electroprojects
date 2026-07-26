@@ -81,7 +81,7 @@ export default function CartPage() {
                       </button>
                     </div>
                   </div>
-                  <p className="text-lg font-semibold text-slate-900 dark:text-white">${(item.price * item.quantity).toFixed(2)}</p>
+                  <p className="text-lg font-semibold text-slate-900 dark:text-white">₹{(item.price * item.quantity).toFixed(2)}</p>
                 </div>
               );
             })}
@@ -93,10 +93,10 @@ export default function CartPage() {
               <button type="button" onClick={handleCoupon} disabled={applying} className="rounded-2xl bg-slate-100 px-4 py-2 text-sm font-medium dark:bg-slate-800">{applying ? '...' : 'Apply'}</button>
             </div>
             <div className="mt-6 space-y-4 text-sm text-slate-600 dark:text-slate-400">
-              <div className="flex items-center justify-between"><span>Subtotal</span><span>${cart.subtotal?.toFixed(2)}</span></div>
+              <div className="flex items-center justify-between"><span>Subtotal</span><span>₹{cart.subtotal?.toFixed(2)}</span></div>
               {cart.discount > 0 ? <div className="flex items-center justify-between text-emerald-600"><span>Discount</span><span>-${cart.discount?.toFixed(2)}</span></div> : null}
-              <div className="flex items-center justify-between"><span>Shipping</span><span>${shipping.toFixed(2)}</span></div>
-              <div className="flex items-center justify-between border-t border-slate-200 pt-3 text-base font-semibold text-slate-900 dark:border-slate-800 dark:text-white"><span>Total</span><span>${((cart.total || 0) + shipping).toFixed(2)}</span></div>
+              <div className="flex items-center justify-between"><span>Shipping</span><span>₹{shipping.toFixed(2)}</span></div>
+              <div className="flex items-center justify-between border-t border-slate-200 pt-3 text-base font-semibold text-slate-900 dark:border-slate-800 dark:text-white"><span>Total</span><span>₹{((cart.total || 0) + shipping).toFixed(2)}</span></div>
             </div>
             <button type="button" onClick={() => navigate('/checkout')} className="mt-6 w-full rounded-full bg-blue-600 px-5 py-3 font-semibold text-white">Proceed to checkout</button>
           </div>

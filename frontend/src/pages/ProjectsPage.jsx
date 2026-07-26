@@ -36,7 +36,7 @@ export default function ProjectsPage() {
                 <p className='mt-2 text-sm text-slate-600 dark:text-slate-400'>{project.shortDescription || project.description}</p>
                 <div className='mt-4 flex items-center justify-between text-sm text-slate-500'>
                   <span>{project.difficulty}</span>
-                  {project.estimatedCost ? <span>${project.estimatedCost}</span> : null}
+                  {project.estimatedCost ? <span>₹{project.estimatedCost}</span> : null}
                 </div>
               </Link>
             </motion.div>
