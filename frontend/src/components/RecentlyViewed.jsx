@@ -24,7 +24,7 @@ export default function RecentlyViewed({ max = 4 }) {
           <Link
             key={p._id}
             to={`/product/${p.slug}`}
-            className="group block overflow-hidden rounded-2xl border border-white/10 bg-slate-900/80 p-3 hover:shadow-lg"
+            className="group block overflow-hidden rounded-2xl border border-white/10 bg-white/90 p-3 hover:shadow-lg dark:bg-slate-900/80"
           >
             <div className="aspect-square overflow-hidden rounded-lg bg-slate-800">
               {p.images ? (

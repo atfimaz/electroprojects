@@ -145,7 +145,7 @@ export default function CheckoutPage() {
       >
         <form
           onSubmit={handleSubmit(onSubmit)}
-          className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm dark:border-slate-800 dark:bg-slate-900"
+          className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm dark:border-slate-800 dark:bg-slate-900/80"
         >
           <h3 className="text-xl font-semibold text-slate-900 dark:text-white">
             Shipping details
@@ -153,14 +153,14 @@ export default function CheckoutPage() {
           <div className="mt-6 space-y-4">
             <div>
               <input
-                className="w-full rounded-2xl border border-slate-300 px-4 py-3 outline-none dark:border-slate-700 dark:bg-slate-800"
+                className="w-full rounded-2xl border border-slate-300 px-4 py-3 bg-white text-slate-900 outline-none dark:border-slate-700 dark:bg-slate-800/70 dark:text-white"
                 placeholder="Full name"
                 {...register("name")}
               />
             </div>
             <div>
               <input
-                className="w-full rounded-2xl border border-slate-300 px-4 py-3 outline-none dark:border-slate-700 dark:bg-slate-800"
+                className="w-full rounded-2xl border border-slate-300 px-4 py-3 bg-white text-slate-900 outline-none dark:border-slate-700 dark:bg-slate-800/70 dark:text-white"
                 placeholder="Email"
                 type="email"
                 {...register("email")}
@@ -168,7 +168,7 @@ export default function CheckoutPage() {
             </div>
             <div>
               <input
-                className="w-full rounded-2xl border border-slate-300 px-4 py-3 outline-none dark:border-slate-700 dark:bg-slate-800"
+                className="w-full rounded-2xl border border-slate-300 px-4 py-3 bg-white text-slate-900 outline-none dark:border-slate-700 dark:bg-slate-800/70 dark:text-white"
                 placeholder="Address"
                 {...register("address")}
               />
@@ -176,14 +176,14 @@ export default function CheckoutPage() {
             <div className="grid gap-4 sm:grid-cols-2">
               <div>
                 <input
-                  className="w-full rounded-2xl border border-slate-300 px-4 py-3 outline-none dark:border-slate-700 dark:bg-slate-800"
+                  className="w-full rounded-2xl border border-slate-300 px-4 py-3 bg-white text-slate-900 outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
                   placeholder="City"
                   {...register("city")}
                 />
               </div>
               <div>
                 <input
-                  className="w-full rounded-2xl border border-slate-300 px-4 py-3 outline-none dark:border-slate-700 dark:bg-slate-800"
+                  className="w-full rounded-2xl border border-slate-300 px-4 py-3 bg-white text-slate-900 outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-white"
                   placeholder="ZIP code"
                   {...register("zip")}
                 />
@@ -198,7 +198,7 @@ export default function CheckoutPage() {
             {isSubmitting ? "Processing..." : "Pay now"}
           </button>
         </form>
-        <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-sm dark:border-slate-800 dark:bg-slate-900/80">
           <h3 className="text-xl font-semibold text-slate-900 dark:text-white">
             Order summary
           </h3>

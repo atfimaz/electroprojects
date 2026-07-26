@@ -116,7 +116,7 @@ export default function ProductPage() {
     <div className="space-y-8">
       <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
         <SEO title={product.name} description={product.description} />
-        <div className="rounded-[2rem] border border-white/10 bg-slate-900/80 p-6">
+        <div className="rounded-[2rem] border border-white/10 bg-white/90 p-6 dark:bg-slate-900/80">
           <div className="aspect-[4/3] rounded-[1.5rem] border border-white/10 bg-gradient-to-br from-brand-500/20 via-cyan-500/10 to-slate-800 overflow-hidden">
             {getImageUrl(product.images?.[mainImageIndex]) ? (
               <img
@@ -134,7 +134,7 @@ export default function ProductPage() {
                   type="button"
                   key={typeof item === "string" ? item : index}
                   onClick={() => setMainImageIndex(index)}
-                  className={`h-24 rounded-2xl border border-white/10 bg-slate-950/70 overflow-hidden ${index === mainImageIndex ? "ring-2 ring-blue-500" : ""}`}
+                  className={`h-24 rounded-2xl border border-white/10 bg-slate-100 dark:bg-slate-950/40 overflow-hidden ${index === mainImageIndex ? "ring-2 ring-blue-500" : ""}`}
                 >
                   {getImageUrl(item) ? (
                     <img
@@ -149,11 +149,11 @@ export default function ProductPage() {
         </div>
 
         <div className="space-y-6">
-          <div className="rounded-[2rem] border border-white/10 bg-slate-900/80 p-6">
+          <div className="rounded-[2rem] border border-white/10 bg-white/90 p-6 dark:bg-slate-900/80">
             <p className="text-sm font-semibold uppercase tracking-[0.25em] text-brand-400">
               {product.category}
             </p>
-            <h1 className="mt-3 text-3xl font-semibold text-white">
+            <h1 className="mt-3 text-3xl font-semibold text-slate-900 dark:text-white">
               {product.name}
             </h1>
             <p className="mt-4 text-slate-400">{product.description}</p>
@@ -175,7 +175,7 @@ export default function ProductPage() {
             <div className="mt-6 flex items-center justify-between border-t border-white/10 pt-6">
               <div>
                 <p className="text-sm text-slate-400">Starting at</p>
-                <p className="text-3xl font-semibold text-white">
+                <p className="text-3xl font-semibold text-slate-900 dark:text-white">
                   ₹{product.price}
                 </p>
               </div>
@@ -186,7 +186,7 @@ export default function ProductPage() {
                   max={product.stock}
                   value={quantity}
                   onChange={(event) => setQuantity(Number(event.target.value))}
-                  className="w-16 rounded-xl border border-white/10 bg-slate-950/70 px-3 py-2 text-center text-white"
+                  className="w-16 rounded-xl border border-white/10 bg-slate-100 dark:bg-slate-950/40 px-3 py-2 text-center text-slate-900 dark:text-white"
                 />
                 <button
                   type="button"
@@ -202,15 +202,15 @@ export default function ProductPage() {
           </div>
 
           {product.downloads?.length > 0 ? (
-            <div className="rounded-[2rem] border border-white/10 bg-slate-900/80 p-6">
-              <h2 className="text-xl font-semibold text-white">
+            <div className="rounded-[2rem] border border-white/10 bg-white/90 p-6 dark:bg-slate-900/80">
+              <h2 className="text-xl font-semibold text-slate-900 dark:text-white">
                 Included resources
               </h2>
               <div className="mt-4 space-y-3">
                 {product.downloads.map((item) => (
                   <div
                     key={item}
-                    className="flex items-center justify-between rounded-2xl border border-white/10 bg-slate-950/70 px-4 py-3 text-sm text-slate-300"
+                    className="flex items-center justify-between rounded-2xl border border-white/10 bg-slate-50 dark:bg-slate-950/40 px-4 py-3 text-sm text-slate-600 dark:text-slate-300"
                   >
                     <span>{item}</span>
                     <button
@@ -225,7 +225,7 @@ export default function ProductPage() {
             </div>
           ) : null}
 
-          <div className="rounded-[2rem] border border-white/10 bg-slate-900/80 p-6">
+          <div className="rounded-[2rem] border border-white/10 bg-white/90 p-6 dark:bg-slate-900/80">
             <div className="flex items-center gap-3 text-slate-300">
               <ShieldCheck className="h-5 w-5 text-emerald-400" />
               Secure checkout, verified vendors, and fast delivery across the
@@ -235,8 +235,10 @@ export default function ProductPage() {
         </div>
       </div>
 
-      <div className="rounded-[2rem] border border-white/10 bg-slate-900/80 p-6">
-        <h2 className="text-xl font-semibold text-white">Customer reviews</h2>
+      <div className="rounded-[2rem] border border-white/10 bg-white/90 p-6 dark:bg-slate-900/80">
+        <h2 className="text-xl font-semibold text-slate-900 dark:text-white">
+          Customer reviews
+        </h2>
         {reviews.length === 0 ? (
           <p className="mt-4 text-sm text-slate-400">
             No reviews yet. Be the first to review this product.
@@ -246,10 +248,10 @@ export default function ProductPage() {
             {reviews.map((review) => (
               <div
                 key={review._id}
-                className="rounded-2xl border border-white/10 bg-slate-950/70 p-4"
+                className="rounded-2xl border border-white/10 bg-slate-50 dark:bg-slate-950/40 p-4"
               >
                 <div className="flex items-center justify-between">
-                  <p className="font-medium text-white">
+                  <p className="font-medium text-slate-900 dark:text-white">
                     {review.user?.name || "Customer"}
                   </p>
                   <Rating value={review.rating} />
@@ -269,11 +271,13 @@ export default function ProductPage() {
           onSubmit={handleReviewSubmit}
           className="mt-8 space-y-4 border-t border-white/10 pt-6"
         >
-          <h3 className="text-lg font-semibold text-white">Write a review</h3>
+          <h3 className="text-lg font-semibold text-slate-900 dark:text-white">
+            Write a review
+          </h3>
           <div className="flex items-center gap-3">
             <label className="text-sm text-slate-400">Rating</label>
             <select
-              className="rounded-xl border border-white/10 bg-slate-950/70 px-3 py-2 text-white"
+              className="rounded-xl border border-white/10 bg-slate-100 dark:bg-slate-950/40 px-3 py-2 text-slate-900 dark:text-white"
               value={reviewForm.rating}
               onChange={(e) =>
                 setReviewForm({ ...reviewForm, rating: Number(e.target.value) })
@@ -287,7 +291,7 @@ export default function ProductPage() {
             </select>
           </div>
           <input
-            className="w-full rounded-2xl border border-white/10 bg-slate-950/70 px-4 py-3 text-white outline-none"
+            className="w-full rounded-2xl border border-white/10 bg-slate-100 dark:bg-slate-950/40 px-4 py-3 text-slate-900 dark:text-white outline-none"
             placeholder="Review title (optional)"
             value={reviewForm.title}
             onChange={(e) =>
@@ -295,7 +299,7 @@ export default function ProductPage() {
             }
           />
           <textarea
-            className="min-h-24 w-full rounded-2xl border border-white/10 bg-slate-950/70 px-4 py-3 text-white outline-none"
+            className="min-h-24 w-full rounded-2xl border border-white/10 bg-slate-100 dark:bg-slate-950/40 px-4 py-3 text-slate-900 dark:text-white outline-none"
             placeholder="Share your experience"
             value={reviewForm.comment}
             onChange={(e) =>
