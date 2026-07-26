@@ -33,11 +33,11 @@ export default function Navbar() {
   return (
     <header className='sticky top-0 z-40 border-b border-slate-200 bg-white/80 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/80'>
       <nav className='mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8'>
-        <Link to='/' className='flex items-center gap-2 text-lg font-semibold tracking-tight text-slate-900 dark:text-white'>
-          <div className='rounded-xl bg-blue-600 p-2 text-white'>
+        <Link to='/' className='flex items-center gap-2 text-lg font-semibold tracking-tight text-slate-900 transition hover:text-cyan-600 dark:text-white dark:hover:text-cyan-400'>
+          <div className='rounded-2xl bg-gradient-to-br from-cyan-500 via-blue-600 to-violet-600 p-2 text-white shadow-lg shadow-cyan-500/20'>
             <Sparkles className='h-5 w-5' />
           </div>
-          MakerHub
+          ElectroProject
         </Link>
 
         <div className='hidden items-center gap-6 md:flex'>

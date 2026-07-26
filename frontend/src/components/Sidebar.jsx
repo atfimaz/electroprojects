@@ -51,7 +51,7 @@ export default function Sidebar() {
   const content = (
     <>
       <div className='mb-8'>
-        <p className='text-sm font-semibold uppercase tracking-[0.2em] text-cyan-600 dark:text-cyan-400'>MakerHub</p>
+        <p className='text-sm font-semibold uppercase tracking-[0.2em] text-cyan-600 dark:text-cyan-400'>ElectroProject</p>
         <h2 className='mt-2 text-xl font-semibold text-slate-900 dark:text-white'>
           {isAdmin ? 'Admin panel' : 'My account'}
         </h2>

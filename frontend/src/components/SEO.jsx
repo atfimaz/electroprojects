@@ -3,8 +3,8 @@ import { Helmet } from 'react-helmet-async';
 const siteUrl = import.meta.env.VITE_APP_URL || 'http://localhost:5173';
 
 export default function SEO({ title, description, image, path = '' }) {
-  const pageTitle = title ? `${title} | MakerHub` : 'MakerHub';
-  const pageDescription = description || 'MakerHub is a modern engineering marketplace for components, kits, learning, projects, and 3D printing services.';
+  const pageTitle = title ? `${title} | ElectroProject` : 'ElectroProject';
+  const pageDescription = description || 'ElectroProject is a modern engineering marketplace for components, kits, learning, projects, and 3D printing services.';
   const url = `${siteUrl}${path}`;
   const ogImage = image || `${siteUrl}/og-default.png`;
 

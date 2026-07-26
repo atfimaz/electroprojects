@@ -12,7 +12,7 @@ export default function DashboardLayout({ title, description, children, eyebrow 
             Back to store
           </Link>
           <Link to='/' className='text-sm font-semibold tracking-tight text-slate-900 dark:text-white'>
-            MakerHub
+            ElectroProject
           </Link>
         </div>
       </div>

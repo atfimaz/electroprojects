@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className='border-t border-slate-200 bg-white/80 dark:border-slate-800 dark:bg-slate-950/70'>
       <div className='mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-4 lg:px-8'>
         <div>
-          <h3 className='text-lg font-semibold text-slate-900 dark:text-white'>MakerHub</h3>
+          <h3 className='text-lg font-semibold text-slate-900 dark:text-white'>ElectroProject</h3>
           <p className='mt-3 text-sm text-slate-600 dark:text-slate-400'>A modern engineering marketplace for components, kits, learning, 3D printing, and custom services.</p>
         </div>
         <div>
@@ -39,8 +39,8 @@ export default function Footer() {
             <a className='rounded-full border border-slate-300 p-2 text-slate-600 dark:border-slate-700 dark:text-slate-300' href='https://instagram.com' target='_blank' rel='noreferrer'><Instagram className='h-4 w-4' /></a>
             <a className='rounded-full border border-slate-300 p-2 text-slate-600 dark:border-slate-700 dark:text-slate-300' href='https://linkedin.com' target='_blank' rel='noreferrer'><Linkedin className='h-4 w-4' /></a>
           </div>
-          <Link to='/register' className='mt-6 inline-flex items-center gap-2 rounded-full bg-blue-600 px-4 py-2 text-sm font-medium text-white'>
-            Join MakerHub <ArrowRight className='h-4 w-4' />
+          <Link to='/register' className='mt-6 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-cyan-500 to-blue-600 px-4 py-2 text-sm font-medium text-white shadow-lg shadow-cyan-500/20'>
+            Join ElectroProject <ArrowRight className='h-4 w-4' />
           </Link>
         </div>
       </div>

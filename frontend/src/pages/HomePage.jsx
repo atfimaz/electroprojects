@@ -58,14 +58,14 @@ export default function HomePage() {
 
   return (
     <div className='space-y-16 pb-12'>
-      <SEO title='Home' description='Discover electronics, engineering kits, custom services, tutorials, and on-demand 3D printing on MakerHub.' path='/' />
-      <section className='grid gap-8 rounded-[2rem] border border-slate-200 bg-gradient-to-br from-blue-600 via-blue-700 to-cyan-500 p-8 shadow-xl lg:grid-cols-[1.15fr_0.85fr] lg:p-12 dark:border-slate-800'>
+      <SEO title='Home' description='Discover electronics, engineering kits, custom services, tutorials, and on-demand 3D printing on ElectroProject.' path='/' />
+      <section className='grid gap-8 rounded-[2rem] border border-slate-200 bg-gradient-to-br from-slate-950 via-violet-950 to-cyan-700 p-8 shadow-[0_25px_80px_-20px_rgba(34,211,238,0.45)] lg:grid-cols-[1.15fr_0.85fr] lg:p-12 dark:border-slate-800'>
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
           <p className='inline-flex rounded-full border border-white/30 bg-white/15 px-3 py-1 text-sm font-medium text-cyan-50'>Engineering platform for builders and innovators</p>
-          <h1 className='mt-6 text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl'>Build smarter products with MakerHub.</h1>
-          <p className='mt-6 max-w-2xl text-lg text-cyan-50'>Discover electronics, engineering kits, custom services, tutorials, and on-demand 3D printing in one professional platform.</p>
+          <h1 className='mt-6 text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl'>Build smarter products with ElectroProject.</h1>
+          <p className='mt-6 max-w-2xl text-lg text-cyan-50'>Discover electronics, engineering kits, custom services, tutorials, and on-demand 3D printing in one premium platform crafted for modern builders.</p>
           <div className='mt-8 flex flex-wrap gap-4'>
-            <Link to='/shop' className='inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-blue-700 transition hover:bg-slate-100'>Explore Marketplace <ArrowRight className='h-4 w-4' /></Link>
+            <Link to='/shop' className='inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-cyan-700 transition hover:bg-slate-100'>Explore Marketplace <ArrowRight className='h-4 w-4' /></Link>
             <Link to='/services' className='rounded-full border border-white/30 px-6 py-3 font-semibold text-white transition hover:bg-white/10'>Request Services</Link>
           </div>
         </motion.div>
@@ -149,7 +149,7 @@ export default function HomePage() {
       </section>
 
       <section>
-        <SectionTitle eyebrow='Latest Blog' title='Knowledge from the MakerHub community' description='Read practical write-ups and engineering insights curated for makers and product teams.' />
+        <SectionTitle eyebrow='Latest Blog' title='Knowledge from the ElectroProject community' description='Read practical write-ups and engineering insights curated for makers and product teams.' />
         {postsLoading ? (
           <LoadingSpinner />
         ) : (
