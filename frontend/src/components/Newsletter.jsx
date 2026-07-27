@@ -30,14 +30,14 @@ export default function Newsletter() {
       <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <div className="max-w-xl">
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-white/80">
-            Stay Connected
+            Stay in the loop
           </p>
           <h3 className="mt-3 text-3xl font-bold text-white">
-            Get product drops, tutorials, and insights
+            New project kits every week.
           </h3>
           <p className="mt-2 text-white/80">
-            Subscribe to stay updated with the latest engineering tools and
-            knowledge.
+            Get notified for new FYP kits, restocks, and student-batch
+            discounts. No spam — just useful stuff.
           </p>
         </div>
         <form

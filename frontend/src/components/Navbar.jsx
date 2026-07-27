@@ -137,7 +137,7 @@ export default function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-40 border-b border-slate-200/50 bg-white/90 backdrop-blur-xl dark:border-slate-800/50 dark:bg-slate-950/90">
+      <header className="sticky top-0 z-40 border-b border-slate-100 bg-white shadow-sm dark:border-slate-800/60 dark:bg-slate-950">
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
           {/* Logo */}
           <Link
@@ -151,14 +151,14 @@ export default function Navbar() {
             </span>
           </Link>
 
-          {/* Desktop Nav Links */}
-          <div className="hidden items-center gap-6 lg:flex">
+          {/* Desktop Nav Links — pill container style */}
+          <div className="hidden items-center rounded-full border border-slate-200 bg-slate-50 px-2 py-1 dark:border-slate-800 dark:bg-slate-900 lg:flex">
             {visibleNavItems.map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
                 className={({ isActive }) =>
-                  `text-sm font-medium transition ${isActive ? "text-blue-600 dark:text-cyan-400" : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"}`
+                  `rounded-full px-4 py-1.5 text-sm font-medium transition ${isActive ? "bg-white text-blue-600 shadow-sm dark:bg-slate-800 dark:text-cyan-400" : "text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"}`
                 }
               >
                 {item.name}

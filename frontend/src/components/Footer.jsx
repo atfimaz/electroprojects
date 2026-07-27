@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Github, Instagram, Linkedin, Mail } from "lucide-react";
+import { ArrowRight, Github, Instagram, Linkedin, Mail, MessageCircle } from "lucide-react";
 
 function LogoIcon() {
   return (
@@ -30,10 +30,12 @@ export default function Footer() {
               <LogoIcon />
               <span className="text-lg font-bold text-slate-900 dark:text-white">ElectroProject</span>
             </Link>
+            <p className="mt-1 text-xs font-medium text-slate-400 dark:text-slate-500">
+              Made by students, for students.
+            </p>
             <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">
-              A modern engineering marketplace for components, kits, learning,
-              3D printing, and custom services. Built for makers, engineers, and
-              innovators.
+              Everything you need for your college project — components, kits,
+              3D printing, and expert help. All in one place.
             </p>
             <div className="mt-6 flex gap-3">
               <a
@@ -65,6 +67,15 @@ export default function Footer() {
                 className="rounded-lg border border-slate-300 p-2 text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 dark:border-slate-700 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
               >
                 <Mail className="h-5 w-5" />
+              </a>
+              <a
+                href="https://wa.me/91XXXXXXXXXX"
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-lg border border-slate-300 p-2 text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 dark:border-slate-700 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white"
+                aria-label="WhatsApp"
+              >
+                <MessageCircle className="h-5 w-5" />
               </a>
             </div>
           </div>

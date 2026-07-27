@@ -2,13 +2,13 @@ import { ArrowRight, Wrench } from "lucide-react";
 import { Link } from "react-router-dom";
 
 export default function ServiceCard({ service }) {
-  const icon = service.icon || Wrench;
+  const Icon = service.icon || Wrench;
 
   return (
     <article className="group overflow-hidden rounded-2xl border border-slate-200/60 bg-white/70 backdrop-blur transition hover:border-slate-300 hover:shadow-[0_20px_60px_rgba(37,99,235,0.15)] dark:border-slate-800/60 dark:bg-slate-900/70 dark:hover:border-slate-700 dark:hover:shadow-[0_20px_60px_rgba(6,182,212,0.1)]">
       <div className="aspect-video bg-gradient-to-br from-cyan-500 via-blue-500 to-indigo-600 p-6 flex items-center justify-center">
         <div className="flex h-16 w-16 items-center justify-center rounded-xl bg-white/20 text-white backdrop-blur-sm">
-          <Wrench className="h-8 w-8" />
+          <Icon className="h-8 w-8" />
         </div>
       </div>
       <div className="space-y-4 p-5">
