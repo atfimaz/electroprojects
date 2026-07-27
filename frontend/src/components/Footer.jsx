@@ -1,15 +1,35 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, Github, Instagram, Linkedin, Mail } from "lucide-react";
 
+function LogoIcon() {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 48 48"
+      fill="none"
+      className="h-8 w-8 flex-shrink-0"
+      style={{ display: "block" }}
+      aria-hidden="true"
+    >
+      <ellipse cx="24" cy="24" rx="22" ry="8" stroke="#4e94e8" strokeWidth="2.2" fill="none" transform="rotate(-50 24 24)" />
+      <ellipse cx="24" cy="24" rx="22" ry="8" stroke="#4e94e8" strokeWidth="2.2" fill="none" transform="rotate(50 24 24)" />
+      <ellipse cx="24" cy="24" rx="22" ry="8" stroke="#4e94e8" strokeWidth="2.2" fill="none" />
+      <circle cx="24" cy="24" r="5" fill="#2563eb" />
+      <circle cx="24" cy="24" r="2.5" fill="#93c5fd" />
+    </svg>
+  );
+}
+
 export default function Footer() {
   return (
     <footer className="border-t border-slate-200/50 bg-white/50 backdrop-blur dark:border-slate-800/50 dark:bg-slate-950/50">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-8 md:grid-cols-4 lg:gap-12">
           <div className="md:col-span-2">
-            <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-              ElectroProject
-            </h3>
+            <Link to="/" className="inline-flex items-center gap-2.5">
+              <LogoIcon />
+              <span className="text-lg font-bold text-slate-900 dark:text-white">ElectroProject</span>
+            </Link>
             <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">
               A modern engineering marketplace for components, kits, learning,
               3D printing, and custom services. Built for makers, engineers, and

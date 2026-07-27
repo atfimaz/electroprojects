@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;0,14..32,700;0,14..32,800;1,14..32,400&display=swap");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -17,10 +17,12 @@
 /* Light mode */
 body {
   margin: 0;
-  min-width: 320px;
   min-height: 100vh;
+  /* Remove min-width to prevent horizontal overflow on mobile */
   background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 50%, #f0fdfa 100%);
   color: #1e293b;
+  /* Prevent horizontal scroll on mobile */
+  overflow-x: hidden;
 }
 
 /* Dark mode */
@@ -46,6 +48,16 @@ body {
 
 * {
   box-sizing: border-box;
+}
+
+/* Prevent horizontal overflow globally */
+html {
+  overflow-x: hidden;
+}
+
+/* Smooth scroll with sticky header offset */
+html {
+  scroll-padding-top: 70px;
 }
 
 ::selection {
@@ -78,5 +90,12 @@ body::before {
   }
   to {
     transform: rotate(360deg);
+  }
+}
+
+/* Mobile: improve tap target sizes */
+@media (max-width: 768px) {
+  button, a {
+    -webkit-tap-highlight-color: transparent;
   }
 }

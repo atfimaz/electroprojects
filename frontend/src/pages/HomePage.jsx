@@ -113,33 +113,33 @@ export default function HomePage() {
         description="Discover electronics, engineering kits, custom services, tutorials, and on-demand 3D printing on ElectroProject."
         path="/"
       />
-      <section className="grid gap-8 rounded-[2rem] border border-slate-200 bg-gradient-to-br from-slate-950 via-violet-950 to-cyan-700 p-8 shadow-[0_25px_80px_-20px_rgba(34,211,238,0.45)] lg:grid-cols-[1.15fr_0.85fr] lg:p-12 dark:border-slate-800">
+      <section className="grid gap-6 rounded-2xl border border-slate-200 bg-gradient-to-br from-slate-950 via-violet-950 to-cyan-700 p-6 shadow-[0_25px_80px_-20px_rgba(34,211,238,0.45)] sm:rounded-[2rem] sm:p-8 lg:grid-cols-[1.15fr_0.85fr] lg:p-12 dark:border-slate-800">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          <p className="inline-flex rounded-full border border-white/30 bg-white/15 px-3 py-1 text-sm font-medium text-cyan-50">
+          <p className="inline-flex rounded-full border border-white/30 bg-white/15 px-3 py-1 text-xs font-medium text-cyan-50 sm:text-sm">
             Engineering platform for builders and innovators
           </p>
-          <h1 className="mt-6 text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl">
+          <h1 className="mt-4 text-3xl font-bold tracking-tight text-white sm:mt-6 sm:text-4xl lg:text-5xl xl:text-6xl">
             Build smarter products with ElectroProject.
           </h1>
-          <p className="mt-6 max-w-2xl text-lg text-cyan-50">
+          <p className="mt-4 text-base text-cyan-50 sm:mt-6 sm:text-lg">
             Discover electronics, engineering kits, custom services, tutorials,
             and on-demand 3D printing in one premium platform crafted for modern
             builders.
           </p>
-          <div className="mt-8 flex flex-wrap gap-4">
+          <div className="mt-6 flex flex-wrap gap-3 sm:mt-8 sm:gap-4">
             <Link
               to="/shop"
-              className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-cyan-700 transition hover:bg-slate-100"
+              className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-cyan-700 transition hover:bg-slate-100 sm:px-6 sm:py-3"
             >
               Explore Marketplace <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               to="/services"
-              className="rounded-full border border-white/30 px-6 py-3 font-semibold text-white transition hover:bg-white/10"
+              className="rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-white/10 sm:px-6 sm:py-3"
             >
               Request Services
             </Link>
@@ -147,22 +147,22 @@ export default function HomePage() {
         </motion.div>
 
         <motion.div
-          initial={{ opacity: 0, x: 20 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.5 }}
-          className="rounded-[2rem] border border-white/20 bg-white/10 p-6 backdrop-blur"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.15 }}
+          className="rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur sm:rounded-[2rem] sm:p-6"
         >
-          <div className="rounded-[1.5rem] border border-white/20 bg-slate-950/30 p-6">
+          <div className="rounded-xl border border-white/20 bg-slate-950/30 p-4 sm:rounded-[1.5rem] sm:p-6">
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm text-cyan-100">Weekly demand</p>
-                <p className="mt-2 text-3xl font-semibold text-white">+24%</p>
+                <p className="mt-1 text-2xl font-semibold text-white sm:mt-2 sm:text-3xl">+24%</p>
               </div>
-              <div className="rounded-2xl bg-white/15 p-3 text-white">
-                <Package className="h-8 w-8" />
+              <div className="rounded-2xl bg-white/15 p-2.5 text-white sm:p-3">
+                <Package className="h-6 w-6 sm:h-8 sm:w-8" />
               </div>
             </div>
-            <div className="mt-8 space-y-4">
+            <div className="mt-5 space-y-3 sm:mt-8 sm:space-y-4">
               {[
                 "Rapid prototyping",
                 "Embedded systems support",
@@ -170,9 +170,9 @@ export default function HomePage() {
               ].map((item) => (
                 <div
                   key={item}
-                  className="flex items-center gap-3 rounded-2xl border border-white/10 bg-slate-900/40 px-4 py-3 text-sm text-cyan-50"
+                  className="flex items-center gap-3 rounded-xl border border-white/10 bg-slate-900/40 px-3 py-2.5 text-sm text-cyan-50 sm:rounded-2xl sm:px-4 sm:py-3"
                 >
-                  <div className="h-2.5 w-2.5 rounded-full bg-cyan-300" />{" "}
+                  <div className="h-2 w-2 flex-shrink-0 rounded-full bg-cyan-300 sm:h-2.5 sm:w-2.5" />
                   {item}
                 </div>
               ))}
