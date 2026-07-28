@@ -2,8 +2,6 @@
 
 MakerHub is a production-ready MERN stack engineering marketplace for components, kits, learning resources, 3D printing services, and custom engineering support.
 
-![ElectroProject Banner](https://i.kek.sh/oKTygZv63j0.png)
-
 ## Structure
 
 - frontend/: React 18 + Vite + Tailwind app
